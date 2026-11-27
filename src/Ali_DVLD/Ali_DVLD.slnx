@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Ali_DVLD_BusinessLayer/Ali_DVLD_Business.csproj" Id="99ad3c87-af60-40e7-9141-baa4f28e50e9" />
+  <Project Path="../Ali_DVLD_DataAccessLayer/Ali_DVLD_DataAccess.csproj" Id="6648231e-6aec-4569-922a-26702451ba9e" />
+  <Project Path="Ali_DVLD.csproj" Id="d65e4cf7-1915-4173-b95d-90f099e52415" />
+</Solution>
